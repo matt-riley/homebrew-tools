@@ -5,20 +5,20 @@
 class Newbrew < Formula
   desc "Browse and inspect new Homebrew formulae from your terminal"
   homepage "https://github.com/matt-riley/newbrew"
-  version "0.4.2"
+  version "0.4.4"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.2/newbrew_0.4.2_darwin_amd64.tar.gz"
-      sha256 "6c712748648e9671225b68ef72f55ed2977c4932922ae1deebfc5c30f5539c8e"
+      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.4/newbrew_0.4.4_darwin_amd64.tar.gz"
+      sha256 "70bcd77395e853db8340f3afaec0984845928dfdc1c1c48871fb18e881ec26b2"
 
       define_method(:install) do
         bin.install "newbrew"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.2/newbrew_0.4.2_darwin_arm64.tar.gz"
-      sha256 "301c5dfda72d43a20d9a8e94c48bc258d4ad9566e84da48577cfa6b767b7bd22"
+      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.4/newbrew_0.4.4_darwin_arm64.tar.gz"
+      sha256 "32821ed654269ab9e4c96f3a827bfd7a358894cb5a8933de260f8f41b789c39b"
 
       define_method(:install) do
         bin.install "newbrew"
@@ -28,15 +28,15 @@ class Newbrew < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.2/newbrew_0.4.2_linux_amd64.tar.gz"
-      sha256 "b277939969f9d1d79e14c58426bf1a6661175ebefc0178c052e8494745213be6"
+      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.4/newbrew_0.4.4_linux_amd64.tar.gz"
+      sha256 "6ae906c3cc7853327f42951f6706c0f72955f09c913956d283d49ef1a6a61fb2"
       define_method(:install) do
         bin.install "newbrew"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.2/newbrew_0.4.2_linux_arm64.tar.gz"
-      sha256 "2a0df47b468bb721c01eda5ff3bc4c1c5801f63db5523cb2c4bf17547c0a6b61"
+      url "https://github.com/matt-riley/newbrew/releases/download/v0.4.4/newbrew_0.4.4_linux_arm64.tar.gz"
+      sha256 "8aa10b92847bc525856f34d017986b9502c1f2e0c37516fc39dee2c796f68f8b"
       define_method(:install) do
         bin.install "newbrew"
       end
