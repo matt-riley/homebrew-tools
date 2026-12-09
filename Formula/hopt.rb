@@ -5,20 +5,20 @@
 class Hopt < Formula
   desc "A TUI to interact with The Hoptimist store"
   homepage "https://github.com/matt-riley/hopcli"
-  version "0.2.18"
+  version "0.2.19"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.18/hopt_Darwin_x86_64.tar.gz"
-      sha256 "24ff825cd8214a31ed9a04de4cd84ad1472362c14a2284e39c69294b0c7d9e37"
+      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.19/hopt_Darwin_x86_64.tar.gz"
+      sha256 "8b41eea5d81b6791f402ce6364995a02cb278af6bd922924f4d7e3dc9eadb323"
 
       define_method(:install) do
         bin.install "hopt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.18/hopt_Darwin_arm64.tar.gz"
-      sha256 "dd4cffa1841d712be867d469b59b9c47beac071ced9cb406575f1a865dceb5d8"
+      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.19/hopt_Darwin_arm64.tar.gz"
+      sha256 "045e46dc6799ff122ba66b5c33a29596b6b2b505979cb3fa36fe86a6737e60bd"
 
       define_method(:install) do
         bin.install "hopt"
@@ -28,15 +28,15 @@ class Hopt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.18/hopt_Linux_x86_64.tar.gz"
-      sha256 "43ae1836fac8a029b51265c425cfbc9b18f8d80d15fb2d2f9463a1fc55d5f054"
+      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.19/hopt_Linux_x86_64.tar.gz"
+      sha256 "dcfd5be1f17352fcfe18151827e0d3c40b06d2cff5c8fbbfaa872f83c0b9c0b5"
       define_method(:install) do
         bin.install "hopt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.18/hopt_Linux_arm64.tar.gz"
-      sha256 "9798beda504c2f173363ac58e2fd03da9a6ed0175a8aa5d291585620d55ef1f5"
+      url "https://github.com/matt-riley/hopcli/releases/download/v0.2.19/hopt_Linux_arm64.tar.gz"
+      sha256 "ac940b7309b3beaa0ca08763390036795e8d80e804b87521c9182b7eaf5deaf3"
       define_method(:install) do
         bin.install "hopt"
       end
