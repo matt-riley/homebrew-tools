@@ -5,20 +5,20 @@
 class Mediacreator < Formula
   desc "Generate media via fal.ai and kie.ai from the CLI and save it to disk"
   homepage "https://github.com/matt-riley/mediacreator"
-  version "0.3.2"
+  version "0.3.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.2/mediacreator_0.3.2_darwin_amd64.tar.gz"
-      sha256 "bc1ac5c3d7b45dece92fbeff70c26273ca774e4c524ed7a871af7713f483d0e1"
+      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.3/mediacreator_0.3.3_darwin_amd64.tar.gz"
+      sha256 "b7802d15b8b4adb83470717124c42bb5591e7754fe620a22db264b21015c1410"
 
       define_method(:install) do
         bin.install "mediacreator"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.2/mediacreator_0.3.2_darwin_arm64.tar.gz"
-      sha256 "94d393e3d21db90a9cb3d3f5ca9a7baff3d9e6b4367b6b6277bdd44fb5b038d1"
+      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.3/mediacreator_0.3.3_darwin_arm64.tar.gz"
+      sha256 "0bbe56b74f88ccaec9ae0523e561a0e676124023a15e3f465ee1d4e301fb0123"
 
       define_method(:install) do
         bin.install "mediacreator"
@@ -28,15 +28,15 @@ class Mediacreator < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.2/mediacreator_0.3.2_linux_amd64.tar.gz"
-      sha256 "0a116a9826c8c29401ffd9182b7638f265f73b05416eaa7d77fd7217f3ee6a10"
+      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.3/mediacreator_0.3.3_linux_amd64.tar.gz"
+      sha256 "ba8ef371a36845704e7ae28c53fd678e3aa2d50e364dfb3821421d0cc6e20dca"
       define_method(:install) do
         bin.install "mediacreator"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.2/mediacreator_0.3.2_linux_arm64.tar.gz"
-      sha256 "04f0691604e5fada1f2c84a96be50637d458d4b629d25eb294d38dd541d06673"
+      url "https://github.com/matt-riley/mediacreator/releases/download/v0.3.3/mediacreator_0.3.3_linux_arm64.tar.gz"
+      sha256 "afa3d6ddf89f4261fd2b32459fefee1b3a485cc26f63afc198e4f02da32889da"
       define_method(:install) do
         bin.install "mediacreator"
       end
