@@ -3,26 +3,26 @@
 class Deadwood < Formula
   desc 'Unused file and dependency analysis for TypeScript, Rust, Go and Lua'
   homepage 'https://github.com/matt-riley/deadwood'
-  version '0.1.2'
+  version '0.1.3'
   license 'MIT'
   on_macos do
     on_intel do
-      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.2/deadwood_darwin_amd64.tar.gz'
-      sha256 'abb1d2a72a1ac79ea07448bb4119cac8d1413c6e064ca86fb98522e5d637acc6'
+      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.3/deadwood_darwin_amd64.tar.gz'
+      sha256 '11238c326459f6ed2f6a1fdfce6014e01fca36e49422fc31f3ab8b1a8e23959c'
     end
     on_arm do
-      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.2/deadwood_darwin_arm64.tar.gz'
-      sha256 '2edabbc2a0596ff64d2ea8aa8a68a978589ff151f7c4c5260e20e14493febe93'
+      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.3/deadwood_darwin_arm64.tar.gz'
+      sha256 '76983ed2577505867f7abcf77cbd8ac9d34fb058dc00554c42dd7b9ba1f4f998'
     end
   end
   on_linux do
     on_intel do
-      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.2/deadwood_linux_amd64.tar.gz'
-      sha256 '97812e15a5b967925b958960711331d96b19a911cdaf56540e9f72d448b5b313'
+      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.3/deadwood_linux_amd64.tar.gz'
+      sha256 '73ff41ff6a59ddc3466904b319dce12a1da9ab71081ebae64162885f0fb6d7d7'
     end
     on_arm do
-      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.2/deadwood_linux_arm64.tar.gz'
-      sha256 'ebab52cc3b899e9c9626a75223564841e59ee13a6456ffdf72c5ce0d04c1303c'
+      url 'https://github.com/matt-riley/deadwood/releases/download/v0.1.3/deadwood_linux_arm64.tar.gz'
+      sha256 '2b4b5dd1adee8117154450f484b9d91b7e30f85ba943093b1936b572eeeb30f2'
     end
   end
   def install
