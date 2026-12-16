@@ -5,20 +5,20 @@
 class Liner < Formula
   desc "Publish Markdown blog posts via lexi's write API"
   homepage "https://github.com/matt-riley/liner"
-  version "1.0.1"
+  version "1.0.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/matt-riley/liner/releases/download/v1.0.1/liner_Darwin_x86_64.tar.gz"
-      sha256 "02fed9eb08ceb6c175c3356e7ec267488ff5a0088bc60e76ea68a64766771c58"
+      url "https://github.com/matt-riley/liner/releases/download/v1.0.2/liner_Darwin_x86_64.tar.gz"
+      sha256 "e73461ca4b2ca68d89c346ec93830b208c4956e9e19734ff4e65aa1f40728d21"
 
       define_method(:install) do
         bin.install "liner"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/matt-riley/liner/releases/download/v1.0.1/liner_Darwin_arm64.tar.gz"
-      sha256 "2110d3473d42f35534a4e3415032c64bc5928935f12c0e98f9d78002aae5ec48"
+      url "https://github.com/matt-riley/liner/releases/download/v1.0.2/liner_Darwin_arm64.tar.gz"
+      sha256 "e66db87a5cc27e9821ff55b630c65f33d7eba91f430b6e88878dd5bc3a6c8238"
 
       define_method(:install) do
         bin.install "liner"
@@ -28,15 +28,15 @@ class Liner < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/liner/releases/download/v1.0.1/liner_Linux_x86_64.tar.gz"
-      sha256 "5fe625c71da8ac019b15d3da9f68d8fe938c6e9c299bb14c8beab716f78fef17"
+      url "https://github.com/matt-riley/liner/releases/download/v1.0.2/liner_Linux_x86_64.tar.gz"
+      sha256 "fd7f1f20778092ec86efbe411c5bc94b7abf180550f8d3c1e021dbf0b4a3431b"
       define_method(:install) do
         bin.install "liner"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/liner/releases/download/v1.0.1/liner_Linux_arm64.tar.gz"
-      sha256 "60338594f57728ec72f6fdce3ece7d9260d55b64f6ea88417dfc971a3b7a5fe9"
+      url "https://github.com/matt-riley/liner/releases/download/v1.0.2/liner_Linux_arm64.tar.gz"
+      sha256 "41cd05c3c692cfdb1bf785b94a876f6eac767df7196cefd09c62697fe3ae8e28"
       define_method(:install) do
         bin.install "liner"
       end
