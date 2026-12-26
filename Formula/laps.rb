@@ -1,28 +1,28 @@
 # frozen_string_literal: true
 # Managed by CI.
 class Laps < Formula
-  desc 'Profile Pi, Codex and Claude Code sessions and spot repeated tool calls'
+  desc 'Profile tool use in Pi, Codex, Claude Code and Antigravity sessions'
   homepage 'https://github.com/matt-riley/laps'
-  version '0.1.2'
+  version '0.1.3'
   license 'GPL-3.0-only'
   on_macos do
     on_intel do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.2/laps_darwin_amd64.tar.gz'
-      sha256 '732e7f815f2fd1e57bb0b2243f1a516bdda570835958e1965c58d09a52da9dca'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.3/laps_darwin_amd64.tar.gz'
+      sha256 '0ef2a0f7810d4e211eb7800a07efc314a5d6f57b99360682cb6fa4df1e4aa25b'
     end
     on_arm do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.2/laps_darwin_arm64.tar.gz'
-      sha256 '12531f28968f5382610e4992a6c58792eadf86ef69734b43ac372dd57cbbbae7'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.3/laps_darwin_arm64.tar.gz'
+      sha256 'f7063e653bd04da5e286e98a6334ff5a36166d4a380e6dccf0a20a40dff64367'
     end
   end
   on_linux do
     on_intel do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.2/laps_linux_amd64.tar.gz'
-      sha256 'e489c7c0eb867cc317b8e128208937a00daaba5bf5e41251d60754e7677b41a1'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.3/laps_linux_amd64.tar.gz'
+      sha256 'b82735da12e73ffc50fccebf1c859cd235cbbab0418bc466d1a52216e1959079'
     end
     on_arm do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.2/laps_linux_arm64.tar.gz'
-      sha256 '0d5827006f27016ed0f62318f0d8002fdcff4ccceee09d17fdd12e3e80756460'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.3/laps_linux_arm64.tar.gz'
+      sha256 'e08e2b0c1ed5d8949247303adea07bae78da8843fbafc88a98c7f9ebdbad4988'
     end
   end
   def install
