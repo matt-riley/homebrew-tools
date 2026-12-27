@@ -3,26 +3,26 @@
 class Laps < Formula
   desc 'Profile tool use in Pi, Codex, Claude Code, Antigravity, OpenCode and Copilot'
   homepage 'https://github.com/matt-riley/laps'
-  version '0.1.12'
+  version '0.1.13'
   license 'GPL-3.0-only'
   on_macos do
     on_intel do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.12/laps_darwin_amd64.tar.gz'
-      sha256 '6a5ca9b80f078fd4433e353d429ca30defb52ef0261d1656d0a0a8385144ebb1'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.13/laps_darwin_amd64.tar.gz'
+      sha256 '8fde6aebc3945150a2a1497d6ec86217ba3b633aa370772322da9dd0bf661aad'
     end
     on_arm do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.12/laps_darwin_arm64.tar.gz'
-      sha256 'fbbed34f7381a7fc16675736d85b4ed501da9feef8bcecd03f89274d6b9327fd'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.13/laps_darwin_arm64.tar.gz'
+      sha256 '24e44434ae9f37a40724372e2f035b4314974d5e034b8a9eed12a464539cdd12'
     end
   end
   on_linux do
     on_intel do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.12/laps_linux_amd64.tar.gz'
-      sha256 'ea8311287c2e89bc38b46e6378c8a6cda5ef86544b744fc2d48da683392e3ead'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.13/laps_linux_amd64.tar.gz'
+      sha256 'b491d533d33cbbd26955e48b5f21c1122793a64923ae983843c90196e984411f'
     end
     on_arm do
-      url 'https://github.com/matt-riley/laps/releases/download/v0.1.12/laps_linux_arm64.tar.gz'
-      sha256 'b642c4cd93d36ef93eb7f54130c9fa1e086246dbb041e33423c4491a01df48e3'
+      url 'https://github.com/matt-riley/laps/releases/download/v0.1.13/laps_linux_arm64.tar.gz'
+      sha256 'cb7ef1a284a9f4734ca4552174e712787e3a77e8960c4c2fba86b647a981ef0f'
     end
   end
   def install
