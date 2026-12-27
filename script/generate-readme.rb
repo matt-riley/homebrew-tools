@@ -1,7 +1,7 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-# Regenerates README.md from Formula/*.rb.
+# Regenerates README.md from Formula/*.rb and Casks/*.rb.
 #
 #   script/generate-readme.rb          rewrite README.md
 #   script/generate-readme.rb --check  exit 1 if README.md is stale
@@ -77,9 +77,10 @@ module ReadmeGenerator
     repo ? "[#{repo}](#{url})" : url
   end
 
-  def render(formulas)
+  def render(formulas, casks: [])
     formulas = formulas.sort_by(&:name)
-    installs = formulas.map { |f| "brew install matt-riley/tools/#{f.name}" }.join("\n")
+    installs = formulas.map { |f| "brew install matt-riley/tools/#{f.name}" }
+    casks.sort.each { |name| installs << "brew install --cask matt-riley/tools/#{name}" }
     rows = formulas.map do |f|
       "| **#{f.name}** | #{f.version} | #{cell(f.desc)} | #{homepage_link(f.homepage)} | #{f.license || '—'} | #{f.platforms} |"
     end.join("\n")
@@ -101,9 +102,9 @@ module ReadmeGenerator
     <<~MD
       # 🍺 matt-riley/tools — Homebrew Tap
 
-      A personal [Homebrew](https://brew.sh) tap containing tools built and maintained by [@matt-riley](https://github.com/matt-riley). Add the tap once and install the formula you need. Browse every tool, with its full README, at [mattriley.tools](https://mattriley.tools).
+      A personal [Homebrew](https://brew.sh) tap containing tools built and maintained by [@matt-riley](https://github.com/matt-riley). Add the tap once and install the formula or cask you need. Browse every tool, with its full README, at [mattriley.tools](https://mattriley.tools).
 
-      <!-- Generated from Formula/*.rb by script/generate-readme.rb. Do not edit by hand. -->
+      <!-- Generated from Formula/*.rb and Casks/*.rb by script/generate-readme.rb. Do not edit by hand. -->
 
       ---
 
@@ -120,7 +121,7 @@ module ReadmeGenerator
       ### Install commands
 
       ```bash
-      #{installs}
+      #{installs.join("\n")}
       ```
 
       ### Migration note for existing `hopt` cask users
@@ -153,7 +154,8 @@ module ReadmeGenerator
 
   def run(root, check:, out: $stdout)
     readme_path = File.join(root, "README.md")
-    expected = render(load_formulas(root))
+    casks = Dir[File.join(root, "Casks", "*.rb")].map { |path| File.basename(path, ".rb") }
+    expected = render(load_formulas(root), casks: casks)
     current = File.exist?(readme_path) ? File.read(readme_path) : ""
 
     if current == expected

@@ -142,6 +142,22 @@ class GenerateReadmeTest < Minitest::Test
     end
   end
 
+  def test_lists_the_app_cask_alongside_formula_install_commands
+    Dir.mktmpdir do |dir|
+      Dir.mkdir(File.join(dir, "Formula"))
+      File.write(File.join(dir, "Formula", "crap.rb"), BLOCK_STYLE)
+      Dir.mkdir(File.join(dir, "Casks"))
+      File.write(File.join(dir, "Casks", "crap-app.rb"), 'cask "crap-app" do end')
+
+      assert ReadmeGenerator.run(dir, check: false, out: StringIO.new)
+      text = File.read(File.join(dir, "README.md"))
+      assert_includes text, "brew install matt-riley/tools/crap\n"
+      assert_includes text, "brew install --cask matt-riley/tools/crap-app\n"
+      refute_includes text, "brew install matt-riley/tools/crap-app"
+      assert ReadmeGenerator.run(dir, check: true, out: StringIO.new)
+    end
+  end
+
   def test_refuses_to_render_an_empty_tap
     Dir.mktmpdir do |dir|
       Dir.mkdir(File.join(dir, "Formula"))
