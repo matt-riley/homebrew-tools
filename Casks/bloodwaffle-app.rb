@@ -1,9 +1,9 @@
 cask "bloodwaffle-app" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.8"
-  sha256 arm:   "6e81ffa04b6c666ed1b8f4b5cf04fe6fe3896d58038f66eea9190894747eff0d",
-         intel: "d9fd516bb178eafc92196fd7e47b9850b2d0b2f40e7e293fb006e3610f88a6dd"
+  version "0.1.9"
+  sha256 arm:   "3e9ce46a27035d6393c1c59f98988ba3a3d877d9a4a0179dc7073e255c58b9b3",
+         intel: "96913bc77f41fb08a14657524cfd33339fa984c59d6e3ae19774194745fe69e4"
 
   # Keep the cask's quarantined download in a separate cache entry from the CLI.
   url "https://github.com/matt-riley/bloodwaffle/releases/download/v#{version}/bloodwaffle_darwin_#{arch}.tar.gz?download=1"
