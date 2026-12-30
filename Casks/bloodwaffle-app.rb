@@ -1,17 +1,15 @@
 cask "bloodwaffle-app" do
-  arch arm: "arm64", intel: "amd64"
-
-  version "0.1.9"
-  sha256 arm:   "3e9ce46a27035d6393c1c59f98988ba3a3d877d9a4a0179dc7073e255c58b9b3",
-         intel: "96913bc77f41fb08a14657524cfd33339fa984c59d6e3ae19774194745fe69e4"
+  version "0.2.0"
+  sha256 "3bc280cd17deb34847c246aa714130fd7aa35de641ffddddaba3b5d0f27e4bbd"
 
   # Keep the cask's quarantined download in a separate cache entry from the CLI.
-  url "https://github.com/matt-riley/bloodwaffle/releases/download/v#{version}/bloodwaffle_darwin_#{arch}.tar.gz?download=1"
+  url "https://github.com/matt-riley/bloodwaffle/releases/download/v#{version}/bloodwaffle_darwin_arm64.tar.gz?download=1"
   name "Bloodwaffle"
   desc "Self-hosted coding workspace with a built-in agent"
   homepage "https://github.com/matt-riley/bloodwaffle"
 
-  depends_on macos: :sequoia
+  depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Bloodwaffle.app"
 
