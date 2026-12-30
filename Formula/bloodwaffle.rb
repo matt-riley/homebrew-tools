@@ -1,34 +1,32 @@
-# frozen_string_literal: true
-# Managed by CI.
 class Bloodwaffle < Formula
-  desc 'Self-hosted coding workspace with a built-in agent'
-  homepage 'https://github.com/matt-riley/bloodwaffle'
-  version '0.1.9'
-  license 'MIT'
+  desc "Self-hosted coding workspace with a built-in agent"
+  homepage "https://github.com/matt-riley/bloodwaffle"
+  version "0.2.0"
+  license "MIT"
+
   on_macos do
-    on_intel do
-      url 'https://github.com/matt-riley/bloodwaffle/releases/download/v0.1.9/bloodwaffle_darwin_amd64.tar.gz'
-      sha256 '96913bc77f41fb08a14657524cfd33339fa984c59d6e3ae19774194745fe69e4'
-    end
-    on_arm do
-      url 'https://github.com/matt-riley/bloodwaffle/releases/download/v0.1.9/bloodwaffle_darwin_arm64.tar.gz'
-      sha256 '3e9ce46a27035d6393c1c59f98988ba3a3d877d9a4a0179dc7073e255c58b9b3'
-    end
+    depends_on arch: :arm64
+    depends_on macos: :tahoe
+    url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.0/bloodwaffle_darwin_arm64.tar.gz"
+    sha256 "3bc280cd17deb34847c246aa714130fd7aa35de641ffddddaba3b5d0f27e4bbd"
   end
+
   on_linux do
     on_intel do
-      url 'https://github.com/matt-riley/bloodwaffle/releases/download/v0.1.9/bloodwaffle_linux_amd64.tar.gz'
-      sha256 '759dddc952aac2085b36edf3a82911a5c32d490269038b0956ec8c2484920f62'
+      url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.0/bloodwaffle_linux_amd64.tar.gz"
+      sha256 "c6045bb652d37fe8a062ead6b11e39e1d35a251b4da3df6317da2170abe6375d"
     end
     on_arm do
-      url 'https://github.com/matt-riley/bloodwaffle/releases/download/v0.1.9/bloodwaffle_linux_arm64.tar.gz'
-      sha256 '89b0e5b518b18aadc47d0f2482a24c5fe3b8b6976b477639ed2ba030dda945af'
+      url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.0/bloodwaffle_linux_arm64.tar.gz"
+      sha256 "bf722c4f4dcfff4db4d0a7c65b537d5329d4876f2ed274cf6c72f0d5d050f638"
     end
   end
+
   def install
-    bin.install 'bloodwaffle'
+    bin.install "bloodwaffle"
   end
+
   test do
-    system bin/'bloodwaffle', '--version'
+    system bin/"bloodwaffle", "--version"
   end
 end
