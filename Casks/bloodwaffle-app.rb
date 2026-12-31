@@ -1,6 +1,6 @@
 cask "bloodwaffle-app" do
-  version "0.2.7"
-  sha256 "f065f6e8794fd03720eac52e2b77dc75fe9b67fd2d680e5c06119f2d3bb06840"
+  version "0.2.8"
+  sha256 "ebb7dfe1d0782f87df8f2b5468d82fbcd8e1bf702000fa3f85eed5a69ca14fb2"
 
   # Keep the cask's quarantined download in a separate cache entry from the CLI.
   url "https://github.com/matt-riley/bloodwaffle/releases/download/v#{version}/bloodwaffle_darwin_arm64.tar.gz?download=1"
