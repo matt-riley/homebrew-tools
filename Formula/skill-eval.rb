@@ -5,20 +5,20 @@
 class SkillEval < Formula
   desc "Automated CLI for evaluating AI agent skills"
   homepage "https://github.com/matt-riley/skill-evaluator"
-  version "1.6.5"
+  version "1.6.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.5/skill-eval_Darwin_x86_64.tar.gz"
-      sha256 "f4c324fbb6277b9ebc55b42dc75243960688c0d2b5946585ba3a3842d7b2dea6"
+      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.6/skill-eval_Darwin_x86_64.tar.gz"
+      sha256 "3d13fa2d1ab9336dc41fbd424123f4020d1fe60d19ac0f13c0dc06c852d77535"
 
       define_method(:install) do
         bin.install "skill-eval"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.5/skill-eval_Darwin_arm64.tar.gz"
-      sha256 "5d417c39e95d5eab45e15727cde91e283cd9f5efc18ad1ea3c509717086a850b"
+      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.6/skill-eval_Darwin_arm64.tar.gz"
+      sha256 "162deced8ba668ca7eb40e0ef8414154dce0125c61be0d7109c437c853ce8042"
 
       define_method(:install) do
         bin.install "skill-eval"
@@ -28,15 +28,15 @@ class SkillEval < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.5/skill-eval_Linux_x86_64.tar.gz"
-      sha256 "4143d667b7bbd6f317e73fa5d7ff48d6e9c45b35f941ca6b9a2f8a2ebda1db5f"
+      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.6/skill-eval_Linux_x86_64.tar.gz"
+      sha256 "c64ceb4c7d3c0d556456d4c1a09ec4ea2de3c84d157531afcb30f318e553d4c0"
       define_method(:install) do
         bin.install "skill-eval"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.5/skill-eval_Linux_arm64.tar.gz"
-      sha256 "b3bd19e982f9763c1b36d5443dea051331ccc228f3dd84f0eb85cf8d055043b4"
+      url "https://github.com/matt-riley/skill-evaluator/releases/download/v1.6.6/skill-eval_Linux_arm64.tar.gz"
+      sha256 "a93c298d2de940909b5f1878049695b78ef136cef1f98fd03a569ab706c9b982"
       define_method(:install) do
         bin.install "skill-eval"
       end
