@@ -1,24 +1,24 @@
 class Bloodwaffle < Formula
   desc "Self-hosted coding workspace with a built-in agent"
   homepage "https://github.com/matt-riley/bloodwaffle"
-  version "0.2.7"
+  version "0.2.8"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :tahoe
-    url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.7/bloodwaffle_darwin_arm64.tar.gz"
-    sha256 "f065f6e8794fd03720eac52e2b77dc75fe9b67fd2d680e5c06119f2d3bb06840"
+    url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.8/bloodwaffle_darwin_arm64.tar.gz"
+    sha256 "ebb7dfe1d0782f87df8f2b5468d82fbcd8e1bf702000fa3f85eed5a69ca14fb2"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.7/bloodwaffle_linux_amd64.tar.gz"
-      sha256 "af2a709149541d285d9a78e186c689c13b6b0144e62f438ffdeb52f1fbada8bb"
+      url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.8/bloodwaffle_linux_amd64.tar.gz"
+      sha256 "77f7bb919de4ff94af431885eb4cf6d49b21fce481d8b8a061518df1226c3a99"
     end
     on_arm do
-      url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.7/bloodwaffle_linux_arm64.tar.gz"
-      sha256 "cefd8921ff9edf9854cc65ef6cb38b6e58b59026528a15d9fc348523e3c115a7"
+      url "https://github.com/matt-riley/bloodwaffle/releases/download/v0.2.8/bloodwaffle_linux_arm64.tar.gz"
+      sha256 "1e5ea5febdba3797500ae55e547b001fabe88f35412c687396857bf028827431"
     end
   end
 
